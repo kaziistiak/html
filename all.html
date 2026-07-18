@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tags Practice</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>My HTML Practice Page</h1>
+        <p>Welcome to my webpage.</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#table">Table</a> |
+        <a href="#form">Form</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About HTML</h2>
+
+            <p>
+                HTML means <strong>HyperText Markup Language</strong>.
+                It is used to create webpages.
+            </p>
+
+            <b>Bold Text</b><br>
+            <i>Italic Text</i><br>
+            <u>Underlined Text</u><br>
+            <mark>Highlighted Text</mark><br>
+            <del>Deleted Text</del><br>
+
+            <p>H<sub>2</sub>O and X<sup>2</sup></p>
+
+            <img src="images.jpg" alt="My Image" width="200">
+
+            <br><br>
+
+            <a href="https://www.google.com" target="_blank">
+                Visit Google
+            </a>
+        </section>
+
+        <section>
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <ol>
+                <li>Learn HTML</li>
+                <li>Learn CSS</li>
+                <li>Learn JavaScript</li>
+            </ol>
+        </section>
+
+        <section id="table">
+            <h2>Student Information</h2>
+
+            <table border="1">
+                <tr>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>Kazi Istiak</td>
+                    <td>CSE</td>
+                    <td>3rd Year</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="form">
+            <h2>Registration Form</h2>
+
+            <form>
+                <label>Name:</label>
+                <input type="text"><br><br>
+
+                <label>Email:</label>
+                <input type="email"><br><br>
+
+                <label>Password:</label>
+                <input type="password"><br><br>
+
+                <label>Gender:</label>
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+                <br><br>
+
+                <label>Country:</label>
+                <select>
+                    <option>Bangladesh</option>
+                    <option>India</option>
+                </select>
+                <br><br>
+
+                <textarea rows="4" cols="30">
+Write your message
+                </textarea>
+                <br><br>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </form>
+        </section>
+
+        <details>
+            <summary>Click for more information</summary>
+            <p>This is hidden information.</p>
+        </details>
+
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2026 Kazi Istiak</p>
+    </footer>
+
+</body>
+</html>
